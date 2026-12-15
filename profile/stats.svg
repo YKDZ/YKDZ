@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">YKDZ&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 58, Total Commits  (last year) : 5950, Total PRs: 46, Total Issues: 125, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 58, Total Commits  (last year) : 6122, Total PRs: 46, Total Issues: 125, Contributed to (last year): 27</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 96.56247239206694;
+        stroke-dashoffset: 96.56247130428504;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >6k</text>
+      >6.1k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >26</text>
+      >27</text>
     </g>
   </g>
     </svg>
